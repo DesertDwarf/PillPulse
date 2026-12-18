@@ -8,6 +8,8 @@
 
 It was built first for **Pebble Time 2** and supports all seven current Pebble platforms.
 
+**[Install PillPulse on the Pebble Appstore](https://apps.repebble.com/a3d6142dd5054e8f826b5358)**
+
 ## Features
 
 - **Offline reminders.** Doses are scheduled with the Pebble Wakeup API on the watch, so alerts fire without a phone connection. Stores up to 16 medications.
@@ -69,6 +71,10 @@ PillPulse keeps your data on your watch and phone.
 - The only network feature is the optional **Timeline Pins** setting, which is **off by default**. If you turn it on, the Pebble phone app asks for permission, and PillPulse sends your upcoming doses to the Pebble Timeline service so they appear in your timeline. When it is off, PillPulse never requests Timeline access.
 
 ## Install
+
+### Pebble Appstore
+
+Install directly from the [Pebble Appstore listing](https://apps.repebble.com/a3d6142dd5054e8f826b5358), then open PillPulse's settings from the Pebble phone app to add your medications.
 
 ### Sideload the release
 
