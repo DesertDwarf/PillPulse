@@ -1,0 +1,21 @@
+# Pebble / Waf build output
+build/
+.lock-waf_*
+.wafpickle-*
+
+# Python
+*.pyc
+__pycache__/
+
+# Node
+node_modules/
+
+# Emulator / test state
+saved_config.json
+
+# OS / editor
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log

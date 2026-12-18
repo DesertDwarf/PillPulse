@@ -1,0 +1,35 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:NS}
+html,body{margin:0;padding:0;width:720px;height:320px;overflow:hidden}
+body{position:relative;background:linear-gradient(120deg,#0B1220 0%,#101a2e 55%,#162238 100%);font-family:"Noto Sans","DejaVu Sans",sans-serif;color:#F8FAFC}
+.wave{position:absolute;inset:0;opacity:.55}
+.glow{position:absolute;left:-60px;top:20px;width:420px;height:300px;background:radial-gradient(closest-side,rgba(20,184,166,.22),rgba(20,184,166,0))}
+.icon{position:absolute;left:44px;top:40px;width:84px;height:84px;border-radius:18px;box-shadow:0 8px 24px rgba(0,0,0,.45),0 0 0 1px rgba(94,234,212,.25)}
+.title{position:absolute;left:146px;top:44px;font-size:56px;font-weight:800;letter-spacing:-1.5px;line-height:1}
+.title span{color:#2DD4BF}
+.tag{position:absolute;left:46px;top:146px;font-size:21px;font-weight:500;color:#CBD5E1;letter-spacing:.1px}
+.badges{position:absolute;left:44px;top:226px;display:flex;flex-direction:column;gap:0}
+.row1{display:flex;gap:10px}
+.badge{display:inline-flex;align-items:center;gap:7px;padding:7px 13px;border-radius:999px;background:rgba(45,212,191,.10);border:1.5px solid rgba(45,212,191,.45);font-size:14px;font-weight:600;color:#E2FBF7;white-space:nowrap}
+.dot{width:8px;height:8px;border-radius:50%;background:#2DD4BF}
+.watch{position:absolute;border-radius:14px;overflow:hidden;box-shadow:0 14px 34px rgba(0,0,0,.55);border:3px solid #334155;background:#000}
+.watch img{display:block;width:100%;height:100%;image-rendering:pixelated}
+.w1{left:432px;top:44px;width:150px;height:171px;transform:rotate(-4deg)}
+.w2{left:548px;top:104px;width:150px;height:171px;transform:rotate(4deg)}
+</style></head><body>
+<div class="glow"></div>
+<svg class="wave" viewBox="0 0 720 320" xmlns="http://www.w3.org/2000/svg">
+ <path d="M0 292 L150 292 L168 292 L180 262 L194 316 L208 276 L220 292 L420 292 L720 292" fill="none" stroke="#14B8A6" stroke-width="2" opacity=".28"/>
+ <circle cx="690" cy="20" r="120" fill="none" stroke="#2DD4BF" stroke-width="1.5" opacity=".08"/>
+ <circle cx="690" cy="20" r="160" fill="none" stroke="#2DD4BF" stroke-width="1.5" opacity=".06"/>
+</svg>
+<img class="icon" src="icon_large_144x144.png">
+<div class="title">Pill<span>Pulse</span></div>
+<div class="tag">Offline Pill &amp; Dose Alarms for Pebble</div>
+<div class="badges">
+ <div class="row1"><div class="badge"><i class="dot"></i>14s Repeating Alarm</div><div class="badge"><i class="dot"></i>Custom Buttons</div></div>
+ <div style="margin-top:10px"><div class="badge"><i class="dot"></i>Dark &amp; Light</div></div>
+</div>
+<div class="watch w1"><img src="screenshots/emery_1_schedule.png"></div>
+<div class="watch w2"><img src="screenshots/emery_2_alert.png"></div>
+</body></html>

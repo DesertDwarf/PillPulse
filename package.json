@@ -1,0 +1,81 @@
+{
+  "name": "pillpulse",
+  "author": "Ric Fischer",
+  "version": "1.4.1",
+  "keywords": [
+    "pebble-app"
+  ],
+  "private": true,
+  "dependencies": {},
+  "pebble": {
+    "displayName": "PillPulse",
+    "uuid": "3a30036c-2651-40ed-99d3-78f011f3a11f",
+    "sdkVersion": "3",
+    "enableMultiJS": true,
+    "capabilities": [
+      "configurable"
+    ],
+    "targetPlatforms": [
+      "emery",
+      "basalt",
+      "aplite",
+      "diorite",
+      "chalk",
+      "flint",
+      "gabbro"
+    ],
+    "watchapp": {
+      "watchface": false
+    },
+    "messageKeys": [
+      "MSG_TYPE",
+      "ALARM_TYPE",
+      "AUTO_SNOOZE",
+      "SNOOZE_MINS",
+      "PRIVACY_MODE",
+      "MAX_AUTO_SNOOZE",
+      "NUM_TAKERS",
+      "TAKER_NAMES",
+      "NUM_MEDS",
+      "MED_INDEX",
+      "MED_ID",
+      "MED_ACTIVE",
+      "MED_NAME",
+      "MED_TAKER_ID",
+      "MED_SHAPE",
+      "MED_COLOR",
+      "MED_SCHED_TYPE",
+      "MED_TIMES",
+      "MED_INTERVAL_MINS",
+      "DARK_MODE",
+      "BTN_UP",
+      "BTN_SELECT",
+      "BTN_DOWN"
+    ],
+    "resources": {
+      "media": [
+        {
+          "type": "bitmap",
+          "name": "IMAGE_MENU_ICON",
+          "file": "images/icon_menu.png",
+          "menuIcon": true
+        },
+        {
+          "type": "bitmap",
+          "name": "IMAGE_ICON_SNOOZE",
+          "file": "images/icon_snooze.png"
+        },
+        {
+          "type": "bitmap",
+          "name": "IMAGE_ICON_SKIP",
+          "file": "images/icon_skip.png"
+        },
+        {
+          "type": "bitmap",
+          "name": "IMAGE_ICON_TAKEN",
+          "file": "images/icon_taken.png"
+        }
+      ]
+    }
+  }
+}
